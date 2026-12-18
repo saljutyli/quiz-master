@@ -10,6 +10,14 @@ Coaches manage scenarios and questions and follow trainees' results; trainees lo
 The live demo runs entirely in the browser (GitHub Pages cannot run PHP), with the same pages, design and demo data.
 Its data is saved in your own browser, so you can try everything, including the coach dashboard, without affecting anyone else.
 
+## Screenshots
+
+| Sign in | Training scenarios |
+| --- | --- |
+| ![Sign-in page](docs/screenshots/login.png) | ![Scenarios page](docs/screenshots/scenarios.png) |
+
+![Coach dashboard](docs/screenshots/coach-dashboard.png)
+
 ## Features
 
 - Login with two roles: **coach** and **trainee**
