@@ -953,3 +953,43 @@ footer p { margin: 0 0 12px; font-size: 15px; }
   .manage-row { flex-direction: column; align-items: stretch; }
   .history-item { flex-wrap: wrap; }
 }
+
+/* ===== BROWSER DEMO (GitHub Pages version) ===== */
+.demo-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 16px;
+  padding: 8px 16px;
+  background: rgba(94, 234, 212, 0.08);
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.demo-bar button {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--mint);
+  border-radius: 6px;
+  padding: 3px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.demo-bar a { color: var(--primary); text-decoration: none; font-weight: 600; }
+.demo-bar a:hover, .demo-bar button:hover { color: var(--text); }
+
+.demo-accounts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.demo-accounts p { margin: 0; }
+.demo-accounts .dash-btn { margin-top: 0; }

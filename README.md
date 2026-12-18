@@ -5,6 +5,11 @@ Coaches manage scenarios and questions and follow trainees' results; trainees lo
 
 نظام اختبارات إلكتروني: المدرب يدير السيناريوهات والأسئلة ويتابع النتائج، والمتدرب يسجّل دخوله ويحل السيناريوهات ويشوف نتيجته.
 
+**Live demo:** <https://saljutyli.github.io/quiz-master/>
+
+The live demo runs entirely in the browser (GitHub Pages cannot run PHP), with the same pages, design and demo data.
+Its data is saved in your own browser, so you can try everything, including the coach dashboard, without affecting anyone else.
+
 ## Features
 
 - Login with two roles: **coach** and **trainee**
@@ -56,6 +61,7 @@ manage_questions.php  Add, edit and delete questions and their choices
 database.sql          Tables and demo data
 css/style.css         Styles
 js/main.js            Password toggle, dashboard tabs, search, delete confirmation
+demo/                 Browser-only version published to GitHub Pages
 ```
 
 ## About
